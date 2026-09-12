@@ -1,4 +1,3 @@
-Welcome to the LCCE wiki!
 # Lightman's Currency: Claim Economy
 
 Welcome to the wiki for **Claim Economy** — a NeoForge mod that connects [Lightman's Currency](https://www.curseforge.com/minecraft/mc-mods/lightmans-currency) to your claim mod of choice, turning land claiming and protection into a real, ongoing economy.
